@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FEED = ROOT / "features" / "updates" / "notices.json"
-INDEX_URL = "https://www.pib.gov.in/AllRelease.aspx?MenuId=24&PMO=1&lang=1&reg=1"
+INDEX_URL = "https://www.pib.gov.in/AllRelease.aspx?MenuId=287&PMO=1&lang=1&reg=3"
 UA = "RailwayMitraNewsBot/1.0 (+https://github.com/sharerohit111-pixel/railway-mitra)"
 MAX_NEW = 15
 
@@ -303,6 +303,22 @@ def main():
             print("Skipping PIB item", prid, str(exc), file=sys.stderr)
             continue
     other_added = sync_official_indexes(notices, known)
+    # Keep one canonical record per notice ID and source URL. Older feed versions
+    # could contain duplicate PIB IDs; duplicates made the app show repeated news.
+    unique = []
+    seen_ids = set()
+    seen_urls = set()
+    for notice in notices:
+        notice_id = str(notice.get("id", "")).strip()
+        source_url = str(notice.get("sourceUrl", "")).strip()
+        if (notice_id and notice_id in seen_ids) or (source_url and source_url in seen_urls):
+            continue
+        if notice_id:
+            seen_ids.add(notice_id)
+        if source_url:
+            seen_urls.add(source_url)
+        unique.append(notice)
+    notices = unique
     notices.sort(key=lambda n: str(n.get("publishedAt", "")), reverse=True)
     payload["notices"] = notices
     payload["updatedAt"] = dt.date.today().isoformat()
