@@ -193,14 +193,6 @@
 
   <script src="assets/js/module-loader.js"></script>
     <script src="assets/js/app.js"></script>
-<script>
-if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" })
-            .then(registration => registration.update())
-            .catch(error => console.error("Service Worker Error:", error));
-    });
-}
-</script>
+<script src="assets/js/pwa-auto-update.js"></script>
 </body>
 </html>
