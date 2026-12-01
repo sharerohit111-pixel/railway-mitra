@@ -1,7 +1,21 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "notices": [
+    {
+      "id": "da-jan-2027-cpi-iw-outlook",
+      "category": "pay",
+      "verified": true,
+      "projection": true,
+      "publishedAt": "2026-12-02",
+      "titleEn": "January 2027 DA: Possible increase of around 5% — October 2026 CPI-IW update",
+      "titleHi": "जनवरी 2027 DA: लगभग 5% वृद्धि की संभावना — अक्टूबर 2026 CPI-IW अपडेट",
+      "summaryEn": "The Labour Bureau press-release image supplied for this update reports CPI-IW at 156.7 for October 2026, up 1.2 points from September, with year-on-year inflation at 6.09%. A 5% DA increase from January 2027 is only a projection, not an announced Government decision. Open the detailed note for group-wise figures and an illustrative salary calculation.",
+      "summaryHi": "उपलब्ध Labour Bureau प्रेस रिलीज़ के अनुसार अक्टूबर 2026 CPI-IW 156.7 रहा, जो सितंबर से 1.2 अंक अधिक है। साल-दर-साल महँगाई 6.09% रही। जनवरी 2027 से 5% DA वृद्धि केवल संभावित अनुमान है, सरकारी घोषणा नहीं। समूहवार आँकड़ों और वेतन उदाहरण के लिए विस्तृत खबर खोलें।",
+      "sourceName": "Labour Bureau press release image supplied for this update · F. No. 5/1/2021-CPI · 30 Nov 2026",
+      "sourceUrl": "./january-2027-da-outlook.html",
+      "keywords": "DA Dearness Allowance January 2027 CPI-IW Labour Bureau October 2026 5 percent महंगाई भत्ता"
+    },
     {
       "id": "pib-rail-2343433",
       "category": "rbe",
