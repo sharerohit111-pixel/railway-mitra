@@ -39,5 +39,5 @@
 <section class="da-section da-actions"><a href="../../index.html" data-lang="hi">डैशबोर्ड पर वापस जाएँ</a><a href="../../index.html" data-lang="en" hidden>Back to Dashboard</a><a href="../allowances/index.html" data-lang="hi">DA Calculator खोलें</a><a href="../allowances/index.html" data-lang="en" hidden>Open DA Calculator</a></section>
 </article></main><footer class="app-footer"><h3>Railway Mitra</h3><p>Your Railway Digital Companion</p><p>© 2026 Railway Mitra</p></footer>
 <script>(()=>{const b=document.getElementById("daLang");let lang="hi";try{lang=localStorage.getItem("railwayMitraLanguage")==="en"?"en":"hi"}catch{}const render=()=>{document.documentElement.lang=lang;document.querySelectorAll("[data-lang]").forEach(e=>e.hidden=e.dataset.lang!==lang);b.textContent=lang==="hi"?"English":"हिन्दी"};b.addEventListener("click",()=>{lang=lang==="hi"?"en":"hi";try{localStorage.setItem("railwayMitraLanguage",lang)}catch{}render()});render()})();</script>
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("../../service-worker.js").catch(console.error));</script>
+<script src="../../assets/js/pwa-auto-update.js"></script>
 </body></html>
