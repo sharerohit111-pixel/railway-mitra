@@ -1,7 +1,46 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "notices": [
+    {
+      "id": "pib-rail-2345945",
+      "category": "zone",
+      "verified": true,
+      "publishedAt": "2026-12-05",
+      "titleEn": "Indian Railways Records 140.63 MT Freight Loading in November 2026, Up 3.63% Over November 2025",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2345945",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
+    {
+      "id": "pib-rail-2345903",
+      "category": "medical",
+      "verified": true,
+      "publishedAt": "2026-12-05",
+      "titleEn": "Six Vande Bharat Sleeper Services Record 112% Occupancy Till November 2026",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2345903",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
+    {
+      "id": "pib-rail-2345903",
+      "category": "medical",
+      "verified": true,
+      "publishedAt": "2026-12-05",
+      "titleEn": "Six Vande Bharat Sleeper Services Record 112% Occupancy Till November 2026",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2345903",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
     {
       "id": "pib-rail-2345798",
       "category": "transfer",
