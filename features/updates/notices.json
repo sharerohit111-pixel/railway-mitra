@@ -1,7 +1,20 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "notices": [
+    {
+      "id": "pib-rail-2346183",
+      "category": "rbe",
+      "verified": true,
+      "publishedAt": "2026-12-06",
+      "titleEn": "Union Minister Ashwini Vaishnaw Pays Floral Tribute to Dr. Babasaheb Ambedkar on Mahaparinirvan Diwas",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2346183",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
     {
       "id": "pib-rail-2345945",
       "category": "zone",
