@@ -286,3 +286,76 @@
   }
 
 })();
+
+
+/* Home dashboard compact packing. Existing DOM order, links and favourites
+   remain intact; layout is recalculated only when content or width changes. */
+(() => {
+  "use strict";
+  const mount = () => {
+    const grid = document.querySelector(".dashboard-section .feature-grid");
+    if (!grid || grid.dataset.rmCompactMounted) return;
+    grid.dataset.rmCompactMounted = "1";
+    const ROW = 4;
+    const GAP = 12;
+    let frame = 0;
+    const observed = new Set();
+    const cards = () => Array.from(grid.children).filter(el =>
+      el.matches(".rm-favorite-card,.feature-card"));
+    const layout = () => {
+      frame = 0;
+      if (!grid.clientWidth) return;
+      const columns = getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length;
+      if (!columns) return;
+      const ends = Array(columns).fill(1);
+      const visible = cards().filter(el => !el.hidden && getComputedStyle(el).display !== "none");
+      // Read all natural heights before writing placements.
+      const heights = visible.map(el => el.offsetHeight);
+      const placements = visible.map((el, index) => {
+        const column = ends.indexOf(Math.min(...ends));
+        const span = Math.max(1, Math.ceil((heights[index] + GAP) / ROW));
+        const start = ends[column];
+        ends[column] += span;
+        return {el, column: String(column + 1), row: start + " / span " + span};
+      });
+      for (const p of placements) {
+        if (p.el.style.gridColumn !== p.column) p.el.style.gridColumn = p.column;
+        if (p.el.style.gridRow !== p.row) p.el.style.gridRow = p.row;
+      }
+      grid.classList.add("rm-compact-grid");
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(layout);
+    };
+    const resize = typeof ResizeObserver === "function" ? new ResizeObserver(schedule) : null;
+    const sync = () => {
+      const current = new Set(cards());
+      for (const el of observed) {
+        if (!current.has(el)) {
+          if (resize) resize.unobserve(el);
+          observed.delete(el);
+        }
+      }
+      for (const el of current) {
+        if (!observed.has(el)) {
+          observed.add(el);
+          if (resize) resize.observe(el);
+        }
+      }
+      schedule();
+    };
+    // Favourites reorder/hide direct children; language changes can alter text heights.
+    new MutationObserver(sync).observe(grid, {
+      childList: true, subtree: true, characterData: true,
+      attributes: true, attributeFilter: ["hidden"]
+    });
+    window.addEventListener("resize", schedule, {passive:true});
+    if (document.fonts) document.fonts.ready.then(schedule);
+    sync();
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mount, {once:true});
+  } else {
+    mount();
+  }
+})();
