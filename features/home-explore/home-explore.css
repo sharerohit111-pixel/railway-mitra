@@ -617,3 +617,26 @@ html,body {
   min-height:0!important;
   padding-bottom:13px;
 }
+
+
+/* Compact independent-column dashboard: keep natural card heights without
+   reserving the tallest card's height in the neighbouring column. */
+.feature-grid > [hidden] {
+  display:none!important;
+}
+.feature-grid.rm-compact-grid {
+  grid-auto-rows:4px!important;
+  row-gap:0!important;
+  column-gap:12px;
+  align-items:start!important;
+  align-content:start!important;
+}
+.feature-grid.rm-compact-grid > :is(.rm-favorite-card,.feature-card) {
+  align-self:start!important;
+  min-width:0;
+  height:auto!important;
+  margin:0!important;
+}
+@media(min-width:769px) {
+  .feature-grid.rm-compact-grid {column-gap:16px}
+}
