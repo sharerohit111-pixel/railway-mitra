@@ -299,14 +299,23 @@
     const ROW = 4;
     const GAP = 12;
     let frame = 0;
+    let lastColumns = 0;
     const observed = new Set();
     const cards = () => Array.from(grid.children).filter(el =>
       el.matches(".rm-favorite-card,.feature-card"));
     const layout = () => {
       frame = 0;
       if (!grid.clientWidth) return;
-      const columns = getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length;
-      if (!columns) return;
+      const columns = window.matchMedia("(max-width: 768px)").matches ? 2 : 3;
+      if (lastColumns !== columns) {
+        // Clear old explicit columns before measuring at a new breakpoint.
+        for (const el of cards()) {
+          el.style.removeProperty("grid-column");
+          el.style.removeProperty("grid-row");
+        }
+        lastColumns = columns;
+      }
+      grid.classList.add("rm-compact-grid");
       const ends = Array(columns).fill(1);
       const visible = cards().filter(el => !el.hidden && getComputedStyle(el).display !== "none");
       // Read all natural heights before writing placements.
@@ -322,7 +331,6 @@
         if (p.el.style.gridColumn !== p.column) p.el.style.gridColumn = p.column;
         if (p.el.style.gridRow !== p.row) p.el.style.gridRow = p.row;
       }
-      grid.classList.add("rm-compact-grid");
     };
     const schedule = () => {
       if (!frame) frame = requestAnimationFrame(layout);
