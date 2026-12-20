@@ -1,21 +1,15 @@
 name: Automatic Railway News Sync
 
 on:
-  schedule:
-    - cron: "17 */3 * * *"
+  # Legacy source adapter retained for manual investigation only.
+  # The hourly Automatic Railway Updates Sync owns the scheduled feed.
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "scripts/sync-railway-news.py"
-      - ".github/workflows/railway-news-sync.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: railway-news-sync
+  group: railway-updates-sync
   cancel-in-progress: false
 
 jobs:
