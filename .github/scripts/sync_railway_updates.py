@@ -332,24 +332,46 @@ def main():
     current.raise_for_status()
     meta = current.json()
     payload = json.loads(base64.b64decode(meta["content"]).decode("utf-8"))
-    existing = payload.get("notices", [])
-    by_id = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
-    by_url = {item.get("sourceUrl"): item for item in existing if isinstance(item, dict) and item.get("sourceUrl")}
-    added = 0
-    for item in discovered:
-        if item["id"] not in by_id and item["sourceUrl"] not in by_url:
-            existing.append(item)
-            added += 1
+    previous = payload.get("notices", [])
+    existing = []
+    seen_ids, seen_urls = set(), set()
+
+    def append_unique(item):
+        if not isinstance(item, dict):
+            return False
+        notice_id = str(item.get("id") or "").strip()
+        url = str(item.get("sourceUrl") or "").strip()
+        parsed = urlparse(url)
+        # PIB publishes the same release through multiple URL variants.
+        if parsed.hostname in {"www.pib.gov.in", "pib.gov.in"}:
+            prid = parse_qs(parsed.query).get("PRID", [""])[0]
+            if prid:
+                url = "pib:" + prid
+        if (notice_id and notice_id in seen_ids) or (url and url in seen_urls):
+            return False
+        existing.append(item)
+        if notice_id:
+            seen_ids.add(notice_id)
+        if url:
+            seen_urls.add(url)
+        return True
+
+    # Register each accepted record immediately, including within the same run.
+    for item in previous:
+        append_unique(item)
+    removed = len(previous) - len(existing)
+    added = sum(append_unique(item) for item in discovered)
     existing.sort(key=lambda item: item.get("publishedAt", ""), reverse=True)
     payload["version"] = max(2, int(payload.get("version", 1)))
     payload["updatedAt"] = datetime.now(timezone.utc).date().isoformat()
     payload["notices"] = existing[:MAX_ITEMS]
-    if added == 0:
+    if added == 0 and removed == 0:
         print(f"No new official releases. Existing feed has {len(payload['notices'])} records; source checks completed.")
         return
+    print(f"Removed {removed} duplicate records.")
     body = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     commit = {
-        "message": f"chore(updates): sync {added} official Railway/PIB releases",
+        "message": f"chore(updates): sync {added} official Railway/PIB releases; remove {removed} duplicates",
         "content": base64.b64encode(body.encode("utf-8")).decode("ascii"),
         "sha": meta["sha"],
         "branch": "main"
