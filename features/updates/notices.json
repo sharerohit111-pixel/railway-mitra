@@ -1,7 +1,33 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "notices": [
+    {
+      "id": "pib-rail-2354585",
+      "category": "rbe",
+      "verified": true,
+      "publishedAt": "2026-12-24",
+      "titleEn": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354585",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
+    {
+      "id": "pib-rail-2354384",
+      "category": "transfer",
+      "verified": true,
+      "publishedAt": "2026-12-24",
+      "titleEn": "Rail Journeys Become Safer as Tech Reforms Like Signalling Improvements, Track Renewal and Preventive Maintenance Bring Results",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354384",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
     {
       "id": "pib-rail-2353801",
       "category": "transfer",
