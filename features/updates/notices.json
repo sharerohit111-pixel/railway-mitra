@@ -1,7 +1,33 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-29",
   "notices": [
+    {
+      "id": "pib-rail-2356591",
+      "category": "rbe",
+      "verified": true,
+      "publishedAt": "2026-12-29",
+      "titleEn": "Ministry of Railways and NITI Aayog Sign Statement of Intent to Promote Railway Heritage as a Driver of Economic Growth",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356591",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
+    {
+      "id": "pib-rail-2356589",
+      "category": "rbe",
+      "verified": true,
+      "publishedAt": "2026-12-29",
+      "titleEn": "​​​​​​​Affordable and Modern Rail Travel for Poor and Middle-Class Families Remains Top Priority of Indian Railways: Shri Ashwini Vaishnaw",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356589",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
     {
       "id": "pib-rail-2355719",
       "category": "rbe",
