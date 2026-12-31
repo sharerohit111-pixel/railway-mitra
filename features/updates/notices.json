@@ -1,7 +1,33 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "notices": [
+    {
+      "id": "pib-rail-2357861",
+      "category": "medical",
+      "verified": true,
+      "publishedAt": "2026-12-31",
+      "titleEn": "Delhi Railway Network Set for Major Expansion, 200 Additional Trains Planned Over Next Four Years",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2357861",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
+    {
+      "id": "pib-rail-2357860",
+      "category": "medical",
+      "verified": true,
+      "publishedAt": "2026-12-31",
+      "titleEn": "Hon’ble President of India to Flag Off Badampahad-Puri Express and Inaugurate Redeveloped Badampahad & Rairangpur Railway Stations",
+      "titleHi": "रेल मंत्रालय की आधिकारिक सूचना",
+      "summaryEn": "Official release published by the Ministry of Railways. Open the original PIB/Railway Board release for complete details and applicable dates.",
+      "summaryHi": "रेल मंत्रालय द्वारा जारी आधिकारिक सूचना। पूरी जानकारी और लागू तिथियों के लिए मूल सरकारी विज्ञप्ति देखें।",
+      "sourceName": "Ministry of Railways / PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2357860",
+      "keywords": "Indian Railways Ministry of Railways Railway Board PIB official release"
+    },
     {
       "id": "pib-rail-2357028",
       "category": "rbe",
